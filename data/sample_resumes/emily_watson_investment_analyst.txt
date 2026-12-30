@@ -1,0 +1,6 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Emily Watson - Investment Analyst
+Experience: 3 years.
+Northgate Capital, Equity Research Associate, 2023-2026. Valued consumer companies with discounted cash flow models and wrote buy/sell notes.
+Skills: Valuation, Bloomberg Terminal, Excel modelling, CFA Level II.
+Education: B.S. Finance.

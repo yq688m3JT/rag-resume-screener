@@ -1,0 +1,7 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Omar Haddad - DevOps Engineer
+Experience: 5 years.
+CloudNine Retail, DevOps Engineer, 2021-2026. Automated releases with GitHub Actions and Terraform, and ran Kubernetes clusters on AWS.
+Cut failed deployments by half and joined the on-call rotation.
+Skills: Kubernetes, Terraform, AWS, Docker, Linux, Prometheus.
+Education: B.S. Computer Engineering.

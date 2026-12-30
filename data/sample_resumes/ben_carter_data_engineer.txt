@@ -1,0 +1,7 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Ben Carter - Junior Data Engineer
+Experience: 1 year.
+Greenline Energy, Data Engineer, 2025-2026. Moved nightly CSV loads from cron scripts to Python ETL jobs in Azure Data Factory.
+Documented table lineage for the analytics team.
+Skills: Python, SQL, Azure Data Factory, Power BI.
+Education: B.S. Mathematics.

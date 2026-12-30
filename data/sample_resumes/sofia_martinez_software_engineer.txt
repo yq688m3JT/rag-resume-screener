@@ -1,0 +1,7 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Sofia Martinez - Software Engineer
+Experience: 4 years.
+CloudNest, Backend Software Engineer, 2022-2026. Built REST APIs in Python with FastAPI and Django serving 2 million requests per day.
+Containerized services with Docker and deployed them on AWS ECS with CI/CD in GitHub Actions.
+Skills: Python, FastAPI, Django, PostgreSQL, Docker, AWS, Git.
+Education: B.S. Computer Science.

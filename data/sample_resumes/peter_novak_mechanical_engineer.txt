@@ -1,0 +1,6 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Peter Novak - Mechanical Engineer
+Experience: 9 years.
+TurboWorks, Mechanical Engineer, 2017-2026. Designed pump housings and ran finite element stress analysis.
+Skills: SolidWorks, ANSYS, GD&T, manufacturing.
+Education: B.S. Mechanical Engineering.

@@ -1,0 +1,7 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Jack Murphy - Regional Sales Manager
+Experience: 10 years.
+Apex Office Supplies, Regional Sales Manager, 2016-2026. Led 14 representatives and beat the annual revenue target five years in a row.
+Negotiated contracts with national accounts.
+Skills: Salesforce, negotiation, forecasting, team leadership.
+Education: B.A. Business.

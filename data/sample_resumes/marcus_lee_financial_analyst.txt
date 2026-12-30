@@ -1,0 +1,7 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Marcus Lee - Financial Analyst
+Experience: 2 years.
+Evergreen Bank, Financial Analyst, 2024-2026. Supported loan portfolio analysis and monthly risk reports.
+Automated data pulls with Python and built Excel valuation models.
+Skills: Excel, valuation, Python, Bloomberg Terminal.
+Education: B.S. Economics.

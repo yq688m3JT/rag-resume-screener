@@ -1,0 +1,7 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Victor Ramos - Credit Risk Analyst
+Experience: 4 years.
+Harbor Bank, Credit Risk Analyst, 2022-2026. Scored small-business loans and built probability-of-default models in SAS.
+Reported portfolio exposure to the risk committee.
+Skills: SAS, SQL, Excel, Basel III, credit scoring.
+Education: B.A. Economics.

@@ -1,0 +1,7 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Lucy Tran - Data Engineer
+Experience: 4 years.
+Parcelly Logistics, Data Engineer, 2022-2026. Built Airflow pipelines that load 40 source tables into Snowflake every night.
+Modelled star schemas with dbt and wrote data quality tests.
+Skills: Python, SQL, Airflow, dbt, Snowflake, Spark.
+Education: B.S. Information Systems.

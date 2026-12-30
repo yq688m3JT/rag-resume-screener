@@ -1,0 +1,6 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Grace Liu - Business Intelligence Analyst
+Experience: 2 years.
+Harvest Grocers, BI Analyst, 2024-2026. Built Tableau dashboards that store managers use to track weekly sales and waste.
+Skills: Tableau, SQL, Excel, stakeholder communication.
+Education: B.S. Business Analytics.

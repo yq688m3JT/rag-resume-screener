@@ -1,0 +1,7 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Maria Silva - UX Designer
+Experience: 5 years.
+Finch Travel, UX Designer, 2021-2026. Redesigned the booking flow after usability testing with 30 travellers.
+Maintained the design system.
+Skills: Figma, prototyping, usability testing, accessibility (WCAG).
+Education: B.F.A. Interaction Design.

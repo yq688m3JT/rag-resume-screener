@@ -1,0 +1,7 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Fatima Noor - Backend Java Developer
+Experience: 6 years.
+InsureWell, Backend Developer, 2020-2026. Built claims microservices in Java and Spring Boot with Kafka messaging.
+Mentored two junior developers.
+Skills: Java, Spring Boot, Kafka, PostgreSQL, JUnit.
+Education: B.S. Software Engineering.

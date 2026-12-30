@@ -1,0 +1,7 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Leo Fischer - Cybersecurity Analyst
+Experience: 4 years.
+SafeHarbor Systems, Security Analyst, 2022-2026. Investigated phishing and malware alerts in a 24/7 operations centre.
+Prepared evidence for the SOC 2 audit.
+Skills: Splunk, incident response, SOC 2, CISSP, network forensics.
+Education: B.S. Cybersecurity.

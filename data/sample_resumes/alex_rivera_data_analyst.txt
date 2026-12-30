@@ -1,0 +1,8 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Alex Rivera - Data Analyst
+Experience: 3 years.
+Retail Insights Co., Data Analyst, 2023-2026. Built weekly sales dashboards in Tableau used by 40 store managers.
+Wrote SQL queries in PostgreSQL to join sales, inventory and promotion tables.
+Reduced reporting time by 50% by automating Excel reports with Python and pandas.
+Skills: SQL, Python, pandas, Tableau, Excel, A/B testing.
+Education: B.S. Statistics.

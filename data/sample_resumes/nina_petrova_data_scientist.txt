@@ -1,0 +1,7 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Nina Petrova - Data Scientist
+Experience: 5 years.
+StreamBox, Data Scientist, 2021-2026. Designed A/B tests for the subscription page and predicted which customers would cancel.
+Presented findings to executives every month.
+Skills: Python, scikit-learn, SQL, causal inference, experimentation.
+Education: M.S. Statistics.

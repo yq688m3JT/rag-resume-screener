@@ -1,0 +1,7 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Ryan Osei - Product Manager
+Experience: 6 years.
+PayLoop, Product Manager, 2020-2026. Owned the roadmap for a mobile payments app used by 3 million people.
+Interviewed customers and worked with engineers in two-week sprints.
+Skills: Roadmapping, user research, Jira, SQL basics, agile delivery.
+Education: B.S. Industrial Engineering.

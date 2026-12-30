@@ -1,0 +1,14 @@
+# secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# generated vector index (rebuild with: python build_index.py)
+vectorstore/
+
+# macOS
+.DS_Store

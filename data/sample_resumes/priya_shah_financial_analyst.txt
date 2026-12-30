@@ -1,0 +1,8 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Priya Shah - Financial Analyst
+Experience: 6 years.
+Northbridge Capital, Senior Financial Analyst, 2021-2026. Built three-statement financial models and quarterly forecasts.
+Prepared budget variance reports for the CFO and presented findings to leadership.
+Skills: financial modeling, forecasting, Excel, SQL, Power BI.
+Certification: CFA Level II candidate.
+Education: B.B.A. Finance.

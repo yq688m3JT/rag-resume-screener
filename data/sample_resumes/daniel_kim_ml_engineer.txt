@@ -1,0 +1,7 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Daniel Kim - Machine Learning Engineer
+Experience: 2 years.
+HealthAI Labs, Machine Learning Engineer, 2024-2026. Built a retrieval-augmented generation chatbot over clinical guidelines with LangChain and a vector database.
+Fine-tuned transformer models with PyTorch for text classification.
+Skills: Python, PyTorch, LangChain, RAG, vector databases, NLP.
+Education: M.S. Computer Science.

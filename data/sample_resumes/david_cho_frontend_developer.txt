@@ -1,0 +1,6 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+David Cho - Frontend Developer
+Experience: 3 years.
+Tidepool Media, Frontend Developer, 2023-2026. Built a video dashboard in React and TypeScript and improved page load time.
+Skills: React, TypeScript, CSS, Jest, Next.js.
+Education: B.S. Computer Science.

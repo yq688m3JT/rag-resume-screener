@@ -1,0 +1,6 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Wendy Zhao - Supply Chain Analyst
+Experience: 3 years.
+Orbit Electronics, Supply Chain Analyst, 2023-2026. Forecast demand for 900 parts and reduced excess stock in three warehouses.
+Skills: SAP, demand forecasting, Excel, inventory optimisation.
+Education: B.S. Operations Management.

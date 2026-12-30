@@ -1,0 +1,7 @@
+FICTIONAL SAMPLE RESUME (demo data, not a real person)
+Tom Becker - NLP Engineer
+Experience: 3 years.
+LexiBot, NLP Engineer, 2023-2026. Built a question-answering assistant over 50,000 support articles using embeddings, hybrid search and a cross-encoder.
+Measured answer quality with a labelled test set.
+Skills: Python, Hugging Face, Elasticsearch, LLM evaluation, FastAPI.
+Education: M.S. Computational Linguistics.
